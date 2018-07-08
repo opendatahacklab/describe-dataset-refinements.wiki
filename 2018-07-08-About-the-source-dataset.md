@@ -1,0 +1,2 @@
+# 2018-07-08 About the source dataset
+The [MIUR Open Data Portal](http://dati.istruzione.it/opendata/opendata/catalogo/elements1/?area=Scuole) provide several datasets with different distributions. We are just interested in the _Anagraphics of state schools_ dataset. Data are released under the [IODL 2.0](http://www.dati.gov.it/iodl/2.0/) license. The web server is based on JBoss (we know this thanks to the error message _JBWEB000124: The requested resource is not available_) 
