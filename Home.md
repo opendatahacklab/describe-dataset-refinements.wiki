@@ -11,3 +11,7 @@ Now I want to get the [DCAT](https://www.w3.org/TR/vocab-dcat/) description of t
 ## 2018-07-09 Downloading the dataset
 
 We are interested in the dataset of italian public schools. This dataset is provided in different formats: CSV, JSon, RDF, XML. The RDF version of this dataset, is just  trasposition of the CSV one. In other words, each school is identified by its own RDF resource with attached a fixed set of datatype properties describing the school. In addition, a SPARQL endpoint is provided. However a limit on the size of the returned result exists and paging of SPARQL result does not work.
+
+## 2018-07-10
+
+So which distribution should we use? In order to get an appropriate answer to this question we first need to envisage the products of our experiment: we are going to refine this dataset, thus we will produce new datasets from this source one.
