@@ -14,4 +14,7 @@ We are interested in the dataset of italian public schools. This dataset is prov
 
 ## 2018-07-10
 
-So which distribution should we use? In order to get an appropriate answer to this question we first need to envisage the products of our experiment: we are going to refine this dataset, thus we will produce new datasets from this source one. Let us attempt to describe some _transformation_ steps. As first, we may restrict the dataset with selecting the schools in the municipality of Catania. Focusing our attention on a small set of schools will speed up the development of our experiment due to the smallest amout of resources needed.  On this restricted se 
+So which distribution should we use? In order to get an appropriate answer to this question we first need to envisage the products of our experiment: we are going to refine this dataset, thus we will produce new datasets from this source one. Let us attempt to describe some _transformation_ steps. As first, we may restrict the dataset with selecting the schools in the municipality of Catania. Focusing our attention on a small set of schools will speed up the development of our experiment due to the smallest amout of resources needed.
+
+## 2018-08-18
+
