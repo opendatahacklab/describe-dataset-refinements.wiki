@@ -25,7 +25,7 @@ The dataset of Italian public schools consists of a set of _records_, each one d
   - **IRINW** the corresponding site does not exists or an error is returned on http requests. 
 - records such that the web site is a domain name
   -  the IRI obtained by prepending http:// to the domain name corresponds to a working web site (see before)
-    - **DNWOK** and this is the web site of the school the record is about;
-    - **DNWNOK** but this is not the web site of the school.
+    - **DNWOK** and this is the web site of the school the record is about
+    - **DNWNOK** but this is not the web site of the school
   - **DNNW**the IRI obtained by prepending http:// to the domain name does not corresponds to a working web site
 - **ERR** the string reported in the web site field is neither a URI or a domain name
